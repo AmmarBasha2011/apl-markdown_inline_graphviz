@@ -1,0 +1,20 @@
+{
+  "name": "markdown_inline_graphviz",
+  "package": "markdown-inline-graphviz-extension",
+  "version": "1.0.0",
+  "title": "مكتبة markdown_inline_graphviz للغة APL",
+  "description": "مكتبة markdown_inline_graphviz للغة APL. كلمات عربية للغة APL تلف حزمة markdown_inline_graphviz.",
+  "entry": "markdown_inline_graphviz_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "markdown-inline-graphviz-extension"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "markdown_inline_graphviz"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-markdown_inline_graphviz"
+}
